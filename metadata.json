@@ -1,0 +1,8 @@
+{
+  "name": "V2 Lado - Gestão de Agendamentos e Finanças",
+  "description": "Aplicativo de gestão de agendamentos, clientes e finanças com design Neomórfico (Silk Soft UI) inspirado na identidade visual da Lado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
